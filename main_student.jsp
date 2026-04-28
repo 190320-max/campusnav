@@ -111,7 +111,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700;9..40,800&family=DM+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/CAN/css/common.css">
 <style>
-.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:0 8px;}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:0 8px;width:100%;box-sizing:border-box;}
 .cat-item{border:1.5px solid var(--line);border-radius:var(--r2);padding:18px 8px;text-align:center;text-decoration:none;color:var(--txt);background:var(--white);transition:all .2s;display:block;}
 .cat-item:hover{border-color:var(--blue);box-shadow:var(--shadow2);transform:translateY(-2px);color:var(--blue);}
 .cat-item i{display:block;font-size:24px;margin-bottom:8px;}
