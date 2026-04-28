@@ -111,11 +111,11 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700;9..40,800&family=DM+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/CAN/css/common.css">
 <style>
-.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:0 8px;}
 .cat-item{border:1.5px solid var(--line);border-radius:var(--r2);padding:18px 8px;text-align:center;text-decoration:none;color:var(--txt);background:var(--white);transition:all .2s;display:block;}
 .cat-item:hover{border-color:var(--blue);box-shadow:var(--shadow2);transform:translateY(-2px);color:var(--blue);}
 .cat-item i{display:block;font-size:24px;margin-bottom:8px;}
-.cat-item span{font-size:13px;font-weight:700;}
+.cat-item span{font-size:12px;font-weight:700;line-height:1.2;}
 .cat-item.reserve-btn{border-color:var(--teal);background:var(--teal-lt);}
 .cat-item.reserve-btn:hover{background:var(--teal);color:white;}
 
@@ -125,7 +125,11 @@
 
 /* 모바일 폼 요소 */
 @media(max-width:768px){
-  .cat-grid{grid-template-columns:repeat(2,1fr);}
+  .cat-grid{grid-template-columns:repeat(2,1fr);gap:6px;padding:0 4px;}
+  .cat-item{padding:10px 4px;border-radius:8px;border-width:1px;}
+  .cat-item i{font-size:16px;margin-bottom:4px;}
+  .cat-item span{font-size:11px;font-weight:600;line-height:1.3;}
+
   .tbl tbody select{font-size:11px;padding:3px 6px;width:auto;}
   .tbl tbody .btn-danger{padding:3px 8px;font-size:11px;}
   .tbl tbody td:nth-child(1){font-size:12px;}
@@ -133,8 +137,20 @@
 }
 
 @media(max-width:480px){
+  .cat-grid{grid-template-columns:repeat(2,1fr);gap:6px;padding:0 2px;}
+  .cat-item{padding:10px 4px;border-radius:8px;border-width:1px;}
+  .cat-item i{font-size:16px;margin-bottom:4px;}
+  .cat-item span{font-size:11px;font-weight:600;line-height:1.3;}
+
   .tbl tbody td:nth-child(2),.tbl tbody td:nth-child(3){font-size:9px;}
   .tbl tbody td:nth-child(5){font-size:10px;}
+}
+
+@media(max-width:380px){
+  .cat-grid{grid-template-columns:repeat(2,1fr);gap:6px;}
+  .cat-item{padding:10px 4px;border-radius:8px;border-width:1px;}
+  .cat-item i{font-size:16px;margin-bottom:4px;}
+  .cat-item span{font-size:11px;font-weight:600;line-height:1.3;}
 }
 </style>
 </head>
